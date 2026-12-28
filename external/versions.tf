@@ -15,7 +15,7 @@ terraform {
     }
     digitalocean = {
       source  = "digitalocean/digitalocean"
-      version = "~> 2.114.0"
+      version = "~> 2.115.0"
     }
   }
 }
