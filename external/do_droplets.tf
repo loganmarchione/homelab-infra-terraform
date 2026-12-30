@@ -1,6 +1,6 @@
 resource "digitalocean_droplet" "web01" {
   # doctl compute image list --public
-  image      = "debian-12-x64"
+  image      = "debian-13-x64"
   name       = "web01.external.mariapietropola.com"
   region     = var.do_region
   size       = "s-1vcpu-1gb"
